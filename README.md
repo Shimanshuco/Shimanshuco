@@ -1,2 +1,2 @@
 ## Hi there 👋
- I am Himanshu Kumar Singh
+Turning curiosity into code, and code intto possibilities. 
