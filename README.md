@@ -1,2 +1,2 @@
 ## Hi there 👋
-Turning curiosity into code, and code intto possibilities. 
+Turning curiosity into code, and code into possibilities. 💡💻🚀
